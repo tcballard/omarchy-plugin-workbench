@@ -21,8 +21,8 @@ fn require_verified_install_authority() -> Result<()> {
     )
 }
 const CATALOG_SCHEMA: u32 = 2;
-const MAX_CATALOG_BYTES: u64 = 8 * 1024 * 1024;
-const MAX_CATALOG_PLUGINS: usize = 5_000;
+const MAX_CATALOG_BYTES: u64 = 64 * 1024 * 1024;
+const MAX_CATALOG_PLUGINS: usize = 25_000;
 const MAX_SEARCH_LIMIT: usize = 100;
 const NETWORK_TIMEOUT_SECONDS: u64 = 90;
 const INSTALL_TIMEOUT_SECONDS: u64 = 300;
